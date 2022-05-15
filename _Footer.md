@@ -1,0 +1,1 @@
+🔍 The preparation for this Show and Tell referenced the [workshop library](https://github.com/microsoft/workshop-library/blob/main/full/build-resume-website/4-creating-website.md) my Microsoft.
